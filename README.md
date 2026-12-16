@@ -76,7 +76,7 @@
 ## 💖 Support My Work
 
 <div align="center">
-  <a href="https://ko-fi.com/xflippyy" target="_blank">
+  <a href="https://ko-fi.com/flippyy" target="_blank">
     <img src="https://img.shields.io/badge/Buy_Me_A_Coffee-Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi Donation" />
   </a>
 </div>
