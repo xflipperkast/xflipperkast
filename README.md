@@ -10,7 +10,7 @@
     <a href="https://www.youtube.com/channel/UCHIk4-IrVb6351-NjHbrRow" target="_blank">
       <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
     </a>
-    <a href="https://ko-fi.com/xflippyy" target="_blank">
+    <a href="https://ko-fi.com/flippyy" target="_blank">
       <img src="https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi" />
     </a>
   </p>
